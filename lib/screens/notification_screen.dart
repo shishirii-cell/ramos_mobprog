@@ -1,6 +1,6 @@
 
 import 'package:flutter/material.dart';
-import 'package:quiatchon_mobprog/widgets/notification.dart';
+import 'package:quiatchon_mobprog/widgets/custom_info.dart';
 
 class NotificationScreen extends StatelessWidget {
   const NotificationScreen({super.key});
@@ -34,7 +34,7 @@ class NotificationScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return ListView(
       children: [
-        NotificationItem(
+        CustomInfo(
           userName: 'BATUMBAKAL',
           action: 'Posted:',
           postContent: 'NO TO PAX SILICA NGANIIII.',
@@ -45,7 +45,7 @@ class NotificationScreen extends StatelessWidget {
           ),
         ),
 
-        NotificationItem(
+        CustomInfo(
           userName: 'xo_shiri',
           action: 'Commented on your post:',
           postContent: 'no to pax silica hey #ano na government?',
@@ -56,7 +56,7 @@ class NotificationScreen extends StatelessWidget {
           ),
         ),
 
-        NotificationItem(
+        CustomInfo(
           userName: 'Clark',
           action: 'Posted:',
           postContent: 'Love the scenery here!',
@@ -67,7 +67,7 @@ class NotificationScreen extends StatelessWidget {
           ),
         ),
 
-        NotificationItem(
+        CustomInfo(
           userName: 'Alex',
           action: 'Posted:',
           postContent: 'Keep moving forward.',
@@ -78,7 +78,7 @@ class NotificationScreen extends StatelessWidget {
           ),
         ),
 
-        NotificationItem(
+        CustomInfo(
           userName: 'Taylor',
           action: 'Posted:',
           postContent: 'Good vibes and good memories!',
@@ -89,7 +89,7 @@ class NotificationScreen extends StatelessWidget {
           ),
         ),
 
-        NotificationItem(
+        CustomInfo(
           userName: 'Chris',
           action: 'Commented on your post:',
           postContent: 'Must watch to guys!',
@@ -100,7 +100,7 @@ class NotificationScreen extends StatelessWidget {
           ),
         ),
 
-        NotificationItem(
+        CustomInfo(
           userName: 'Jamie',
           action: 'Posted:',
           postContent: 'Another day, another opportunity.',
@@ -111,7 +111,7 @@ class NotificationScreen extends StatelessWidget {
           ),
         ),
 
-        NotificationItem(
+        CustomInfo(
           userName: 'Morgan',
           action: 'Posted:',
           postContent: '#COMPLETEFAMILY!!!!',
@@ -122,7 +122,7 @@ class NotificationScreen extends StatelessWidget {
           ),
         ),
 
-        NotificationItem(
+        CustomInfo(
           userName: 'Jordan',
           action: 'Shared your post:',
           postContent: 'NO TO PAX SILICA!',
@@ -133,7 +133,7 @@ class NotificationScreen extends StatelessWidget {
           ),
         ),
 
-        NotificationItem(
+        CustomInfo(
           userName: 'Sam',
           action: 'Commented on your post:',
           postContent: 'Nice picture!',
@@ -144,7 +144,7 @@ class NotificationScreen extends StatelessWidget {
           ),
         ),
 
-        NotificationItem(
+        CustomInfo(
           userName: 'Riley',
           action: 'Posted:',
           postContent: 'A little progress every day.',
@@ -155,7 +155,7 @@ class NotificationScreen extends StatelessWidget {
           ),
         ),
 
-        NotificationItem(
+        CustomInfo(
           userName: 'Casey',
           action: 'Shared your post:',
           postContent: 'Keep moving forward.',
@@ -166,7 +166,7 @@ class NotificationScreen extends StatelessWidget {
           ),
         ),
 
-        NotificationItem(
+        CustomInfo(
           userName: 'Avery',
           action: 'Commented on your post:',
           postContent: 'I totally agree!',
@@ -177,7 +177,7 @@ class NotificationScreen extends StatelessWidget {
           ),
         ),
 
-        NotificationItem(
+        CustomInfo(
           userName: 'Drew',
           action: 'Posted:',
           postContent: 'Enjoying the little things.',
@@ -188,7 +188,7 @@ class NotificationScreen extends StatelessWidget {
           ),
         ),
 
-        NotificationItem(
+        CustomInfo(
           userName: 'Morgan',
           action: 'Commented on your post:',
           postContent: 'Beautiful!',
@@ -199,7 +199,7 @@ class NotificationScreen extends StatelessWidget {
           ),
         ),
 
-        NotificationItem(
+        CustomInfo(
           userName: 'Taylor',
           action: 'Shared your post:',
           postContent: 'NO TO PAX SILICA NGANIIIIII.',
@@ -210,7 +210,7 @@ class NotificationScreen extends StatelessWidget {
           ),
         ),
 
-        NotificationItem(
+        CustomInfo(
           userName: 'Jamie',
           action: 'Commented on your post:',
           postContent: 'Keep it up!',
@@ -221,7 +221,7 @@ class NotificationScreen extends StatelessWidget {
           ),
         ),
 
-        NotificationItem(
+        CustomInfo(
           userName: 'Chris',
           action: 'Posted:',
           postContent: 'New day, new opportunities.',
@@ -232,7 +232,7 @@ class NotificationScreen extends StatelessWidget {
           ),
         ),
 
-        NotificationItem(
+        CustomInfo(
           userName: 'Alex',
           action: 'Shared your post:',
           postContent: 'Good vibes and good memories!',
@@ -243,7 +243,7 @@ class NotificationScreen extends StatelessWidget {
           ),
         ),
 
-        NotificationItem(
+        CustomInfo(
           userName: 'Jordan',
           action: 'Commented on your post:',
           postContent: 'Amazing work!',

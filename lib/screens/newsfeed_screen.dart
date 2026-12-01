@@ -1,6 +1,6 @@
 
 import 'package:flutter/material.dart';
-import 'package:quiatchon_mobprog/widgets/newsfeed_card.dart';
+import 'package:quiatchon_mobprog/widgets/post_card.dart';
 
 class NewsfeedScreen extends StatelessWidget {
   const NewsfeedScreen({super.key});
@@ -10,7 +10,7 @@ class NewsfeedScreen extends StatelessWidget {
     return ListView(
       children: const [
         // POST 1 - NO IMAGE
-        NewsfeedCard(
+        PostCard(
           userName: "BATUMBAKAL",
           postContent: "NO TO PAX SILICA NGANIIIIII.",
           date: "November 20, 2026",
@@ -19,7 +19,7 @@ class NewsfeedScreen extends StatelessWidget {
         ),
 
         // POST 2 - PAX IMAGE
-        NewsfeedCard(
+        PostCard(
           userName: "xo_shiri",
           postContent: "no to pax silica hey #ano na government?",
           date: "November 21, 2026",
@@ -30,7 +30,7 @@ class NewsfeedScreen extends StatelessWidget {
         ),
 
         // POST 3
-        NewsfeedCard(
+        PostCard(
           userName: "Clark",
           postContent: "Posted: Love the scenery here!",
           date: "November 22, 2026",
@@ -41,7 +41,7 @@ class NewsfeedScreen extends StatelessWidget {
         ),
 
         // POST 4
-        NewsfeedCard(
+        PostCard(
           userName: "Alex",
           postContent: "Kapagod pero worth it! #travelgoals",
           date: "November 23, 2026",
@@ -52,7 +52,7 @@ class NewsfeedScreen extends StatelessWidget {
         ),
 
         // POST 5
-        NewsfeedCard(
+        PostCard(
           userName: "Taylor",
           postContent: "Good vibes and good memories!",
           date: "November 24, 2026",
@@ -63,7 +63,7 @@ class NewsfeedScreen extends StatelessWidget {
         ),
 
         // POST 6 - NO IMAGE
-        NewsfeedCard(
+        PostCard(
           userName: "Chris",
           postContent: "Never stop chasing your dreams.",
           date: "November 24, 2026",
@@ -72,7 +72,7 @@ class NewsfeedScreen extends StatelessWidget {
         ),
 
         // POST 7
-        NewsfeedCard(
+        PostCard(
           userName: "Jamie",
           postContent: "Lupa ng katutubo, ipaglaban!",
           date: "November 25, 2026",
@@ -81,7 +81,7 @@ class NewsfeedScreen extends StatelessWidget {
         ),
 
         // POST 8
-        NewsfeedCard(
+        PostCard(
           userName: "Morgan",
           postContent: "Enjoying every little moment.",
           date: "November 25, 2026",
@@ -92,7 +92,7 @@ class NewsfeedScreen extends StatelessWidget {
         ),
 
         // POST 9
-        NewsfeedCard(
+        PostCard(
           userName: "Jordan",
           postContent: "Life is better with good company.",
           date: "November 26, 2026",
@@ -103,7 +103,7 @@ class NewsfeedScreen extends StatelessWidget {
         ),
 
         // POST 10
-        NewsfeedCard(
+        PostCard(
           userName: "Sam",
           postContent: "DAPAT MAY MANAGOT.",
           date: "November 27, 2026",
@@ -112,7 +112,7 @@ class NewsfeedScreen extends StatelessWidget {
         ),
 
         // POST 11
-        NewsfeedCard(
+        PostCard(
           userName: "Riley",
           postContent: "A little progress every day adds up.",
           date: "November 28, 2026",

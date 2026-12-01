@@ -1,14 +1,14 @@
 
 import 'package:flutter/material.dart';
 
-class NotificationItem extends StatelessWidget {
+class CustomInfo extends StatelessWidget {
   final String userName;
   final String action;
   final String postContent;
   final String date;
   final VoidCallback onTap;
 
-  const NotificationItem({
+  const CustomInfo({
     super.key,
     required this.userName,
     required this.action,
