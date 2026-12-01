@@ -4,7 +4,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:quiatchon_mobprog/constants.dart';
 import 'package:quiatchon_mobprog/widgets/custom_text.dart';
 
-class NewsfeedCard extends StatelessWidget {
+class PostCard extends StatelessWidget {
   final String userName;
   final String postContent;
   final String date;
@@ -13,7 +13,7 @@ class NewsfeedCard extends StatelessWidget {
   final String? profileImage;
   final String? postImage;
 
-  const NewsfeedCard({
+  const PostCard({
     super.key,
     required this.userName,
     required this.postContent,
