@@ -1,32 +1,47 @@
 
 import 'package:flutter/material.dart';
 import 'package:quiatchon_mobprog/widgets/custom_info.dart';
+import 'package:quiatchon_mobprog/screens/detail_screen.dart';
 
 class NotificationScreen extends StatelessWidget {
   const NotificationScreen({super.key});
 
+  // OPEN NOTIFICATION DETAIL SCREEN
   void _openNotification(
     BuildContext context,
     String userName,
-    String action,
     String postContent,
+    String date,
   ) {
-    showDialog(
-      context: context,
-      builder: (context) {
-        return AlertDialog(
-          title: Text(userName),
-          content: Text('$action $postContent'),
-          actions: [
-            TextButton(
-              onPressed: () {
-                Navigator.pop(context);
-              },
-              child: const Text('Close'),
-            ),
-          ],
-        );
-      },
+    Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (context) => DetailScreen(
+          userName: userName,
+          postContent: postContent,
+          date: date,
+          numOfLikes: 0,
+          imageUrl: '',
+          profileImageUrl: '',
+        ),
+      ),
+    );
+  }
+
+  // OPEN VICTOR VON DOOM DETAIL SCREEN
+  void _openDoomPost(BuildContext context) {
+    Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (context) => const DetailScreen(
+          userName: 'Victor Von Doom',
+          postContent: '',
+          date: 'October 10, 2023',
+          numOfLikes: 0,
+          imageUrl: 'assets/images/doommm.jpg',
+          profileImageUrl: 'assets/images/doommm.jpg',
+        ),
+      ),
     );
   }
 
@@ -34,15 +49,22 @@ class NotificationScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return ListView(
       children: [
+        // VICTOR VON DOOM TEST NOTIFICATION
+        CustomInfo(
+          userName: 'Victor Von Doom',
+          action: 'Posted:',
+          postContent: 'Test Post',
+          date: 'Just now',
+          profileImage: 'assets/images/doommm.jpg',
+          onTap: () => _openDoomPost(context),
+        ),
+
         CustomInfo(
           userName: 'BATUMBAKAL',
           action: 'Posted:',
           postContent: 'NO TO PAX SILICA NGANIIII.',
           date: '1 minute ago',
-          onTap: () => _openNotification(
-            context, 'BATUMBAKAL', 'Posted:',
-            'NO TO PAX SILICA NGANIIII.',
-          ),
+          onTap: () => _openNotification(context, 'BATUMBAKAL', 'NO TO PAX SILICA NGANIIII.', '1 minute ago'),
         ),
 
         CustomInfo(
@@ -50,10 +72,7 @@ class NotificationScreen extends StatelessWidget {
           action: 'Commented on your post:',
           postContent: 'no to pax silica hey #ano na government?',
           date: '5 minutes ago',
-          onTap: () => _openNotification(
-            context, 'xo_shiri', 'Commented on your post:',
-            'no to pax silica hey #ano na government?',
-          ),
+          onTap: () => _openNotification(context, 'xo_shiri', 'no to pax silica hey #ano na government?', '5 minutes ago'),
         ),
 
         CustomInfo(
@@ -61,10 +80,7 @@ class NotificationScreen extends StatelessWidget {
           action: 'Posted:',
           postContent: 'Love the scenery here!',
           date: '10 minutes ago',
-          onTap: () => _openNotification(
-            context, 'Clark', 'Posted:',
-            'Love the scenery here!',
-          ),
+          onTap: () => _openNotification(context, 'Clark', 'Love the scenery here!', '10 minutes ago'),
         ),
 
         CustomInfo(
@@ -72,10 +88,7 @@ class NotificationScreen extends StatelessWidget {
           action: 'Posted:',
           postContent: 'Keep moving forward.',
           date: '15 minutes ago',
-          onTap: () => _openNotification(
-            context, 'Alex', 'Posted:',
-            'Keep moving forward.',
-          ),
+          onTap: () => _openNotification(context, 'Alex', 'Keep moving forward.', '15 minutes ago'),
         ),
 
         CustomInfo(
@@ -83,10 +96,7 @@ class NotificationScreen extends StatelessWidget {
           action: 'Posted:',
           postContent: 'Good vibes and good memories!',
           date: '20 minutes ago',
-          onTap: () => _openNotification(
-            context, 'Taylor', 'Posted:',
-            'Good vibes and good memories!',
-          ),
+          onTap: () => _openNotification(context, 'Taylor', 'Good vibes and good memories!', '20 minutes ago'),
         ),
 
         CustomInfo(
@@ -94,10 +104,7 @@ class NotificationScreen extends StatelessWidget {
           action: 'Commented on your post:',
           postContent: 'Must watch to guys!',
           date: '30 minutes ago',
-          onTap: () => _openNotification(
-            context, 'Chris', 'Commented on your post:',
-            'Must watch to guys!',
-          ),
+          onTap: () => _openNotification(context, 'Chris', 'Must watch to guys!', '30 minutes ago'),
         ),
 
         CustomInfo(
@@ -105,10 +112,7 @@ class NotificationScreen extends StatelessWidget {
           action: 'Posted:',
           postContent: 'Another day, another opportunity.',
           date: '40 minutes ago',
-          onTap: () => _openNotification(
-            context, 'Jamie', 'Posted:',
-            'Another day, another opportunity.',
-          ),
+          onTap: () => _openNotification(context, 'Jamie', 'Another day, another opportunity.', '40 minutes ago'),
         ),
 
         CustomInfo(
@@ -116,10 +120,7 @@ class NotificationScreen extends StatelessWidget {
           action: 'Posted:',
           postContent: '#COMPLETEFAMILY!!!!',
           date: '1 hour ago',
-          onTap: () => _openNotification(
-            context, 'Morgan', 'Posted:',
-            '#COMPLETEFAMILY!!!!',
-          ),
+          onTap: () => _openNotification(context, 'Morgan', '#COMPLETEFAMILY!!!!', '1 hour ago'),
         ),
 
         CustomInfo(
@@ -127,10 +128,7 @@ class NotificationScreen extends StatelessWidget {
           action: 'Shared your post:',
           postContent: 'NO TO PAX SILICA!',
           date: '1 hour ago',
-          onTap: () => _openNotification(
-            context, 'Jordan', 'Shared your post:',
-            'NO TO PAX SILICA!',
-          ),
+          onTap: () => _openNotification(context, 'Jordan', 'NO TO PAX SILICA!', '1 hour ago'),
         ),
 
         CustomInfo(
@@ -138,10 +136,7 @@ class NotificationScreen extends StatelessWidget {
           action: 'Commented on your post:',
           postContent: 'Nice picture!',
           date: '2 hours ago',
-          onTap: () => _openNotification(
-            context, 'Sam', 'Commented on your post:',
-            'Nice picture!',
-          ),
+          onTap: () => _openNotification(context, 'Sam', 'Nice picture!', '2 hours ago'),
         ),
 
         CustomInfo(
@@ -149,10 +144,7 @@ class NotificationScreen extends StatelessWidget {
           action: 'Posted:',
           postContent: 'A little progress every day.',
           date: '3 hours ago',
-          onTap: () => _openNotification(
-            context, 'Riley', 'Posted:',
-            'A little progress every day.',
-          ),
+          onTap: () => _openNotification(context, 'Riley', 'A little progress every day.', '3 hours ago'),
         ),
 
         CustomInfo(
@@ -160,10 +152,7 @@ class NotificationScreen extends StatelessWidget {
           action: 'Shared your post:',
           postContent: 'Keep moving forward.',
           date: '4 hours ago',
-          onTap: () => _openNotification(
-            context, 'Casey', 'Shared your post:',
-            'Keep moving forward.',
-          ),
+          onTap: () => _openNotification(context, 'Casey', 'Keep moving forward.', '4 hours ago'),
         ),
 
         CustomInfo(
@@ -171,10 +160,7 @@ class NotificationScreen extends StatelessWidget {
           action: 'Commented on your post:',
           postContent: 'I totally agree!',
           date: '5 hours ago',
-          onTap: () => _openNotification(
-            context, 'Avery', 'Commented on your post:',
-            'I totally agree!',
-          ),
+          onTap: () => _openNotification(context, 'Avery', 'I totally agree!', '5 hours ago'),
         ),
 
         CustomInfo(
@@ -182,10 +168,7 @@ class NotificationScreen extends StatelessWidget {
           action: 'Posted:',
           postContent: 'Enjoying the little things.',
           date: '6 hours ago',
-          onTap: () => _openNotification(
-            context, 'Drew', 'Posted:',
-            'Enjoying the little things.',
-          ),
+          onTap: () => _openNotification(context, 'Drew', 'Enjoying the little things.', '6 hours ago'),
         ),
 
         CustomInfo(
@@ -193,10 +176,7 @@ class NotificationScreen extends StatelessWidget {
           action: 'Commented on your post:',
           postContent: 'Beautiful!',
           date: 'Yesterday',
-          onTap: () => _openNotification(
-            context, 'Morgan', 'Commented on your post:',
-            'Beautiful!',
-          ),
+          onTap: () => _openNotification(context, 'Morgan', 'Beautiful!', 'Yesterday'),
         ),
 
         CustomInfo(
@@ -204,10 +184,7 @@ class NotificationScreen extends StatelessWidget {
           action: 'Shared your post:',
           postContent: 'NO TO PAX SILICA NGANIIIIII.',
           date: 'Yesterday',
-          onTap: () => _openNotification(
-            context, 'Taylor', 'Shared your post:',
-            'NO TO PAX SILICA NGANIIIIII.',
-          ),
+          onTap: () => _openNotification(context, 'Taylor', 'NO TO PAX SILICA NGANIIIIII.', 'Yesterday'),
         ),
 
         CustomInfo(
@@ -215,10 +192,7 @@ class NotificationScreen extends StatelessWidget {
           action: 'Commented on your post:',
           postContent: 'Keep it up!',
           date: 'Yesterday',
-          onTap: () => _openNotification(
-            context, 'Jamie', 'Commented on your post:',
-            'Keep it up!',
-          ),
+          onTap: () => _openNotification(context, 'Jamie', 'Keep it up!', 'Yesterday'),
         ),
 
         CustomInfo(
@@ -226,10 +200,7 @@ class NotificationScreen extends StatelessWidget {
           action: 'Posted:',
           postContent: 'New day, new opportunities.',
           date: 'Yesterday',
-          onTap: () => _openNotification(
-            context, 'Chris', 'Posted:',
-            'New day, new opportunities.',
-          ),
+          onTap: () => _openNotification(context, 'Chris', 'New day, new opportunities.', 'Yesterday'),
         ),
 
         CustomInfo(
@@ -237,10 +208,7 @@ class NotificationScreen extends StatelessWidget {
           action: 'Shared your post:',
           postContent: 'Good vibes and good memories!',
           date: 'Yesterday',
-          onTap: () => _openNotification(
-            context, 'Alex', 'Shared your post:',
-            'Good vibes and good memories!',
-          ),
+          onTap: () => _openNotification(context, 'Alex', 'Good vibes and good memories!', 'Yesterday'),
         ),
 
         CustomInfo(
@@ -248,10 +216,7 @@ class NotificationScreen extends StatelessWidget {
           action: 'Commented on your post:',
           postContent: 'Amazing work!',
           date: 'Yesterday',
-          onTap: () => _openNotification(
-            context, 'Jordan', 'Commented on your post:',
-            'Amazing work!',
-          ),
+          onTap: () => _openNotification(context, 'Jordan', 'Amazing work!', 'Yesterday'),
         ),
       ],
     );
