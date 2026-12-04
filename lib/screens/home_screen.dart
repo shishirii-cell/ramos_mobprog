@@ -31,11 +31,7 @@ class _HomeScreenState extends State<HomeScreen> {
         shadowColor: fbTextColorWhite,
         elevation: 2,
         title: CustomText(
-          text: _selectedIndex == 0
-              ? 'Sheeree Anne'
-              : _selectedIndex == 1
-                  ? 'Sheeree Anne'
-                  : 'Sheeree Anne',
+          text: 'Sheeree Anne',
           fontSize: ScreenUtil().setSp(25),
           color: fbPrimary,
           fontFamily: 'Klavika',

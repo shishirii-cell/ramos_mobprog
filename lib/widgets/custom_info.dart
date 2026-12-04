@@ -7,6 +7,7 @@ class CustomInfo extends StatelessWidget {
   final String postContent;
   final String date;
   final VoidCallback onTap;
+  final String? profileImage;
 
   const CustomInfo({
     super.key,
@@ -15,7 +16,42 @@ class CustomInfo extends StatelessWidget {
     required this.postContent,
     required this.date,
     required this.onTap,
+    this.profileImage,
   });
+
+  Widget _buildProfileImage() {
+    if (profileImage == null || profileImage!.isEmpty) {
+      return const CircleAvatar(
+        radius: 18,
+        backgroundColor: Colors.red,
+        child: Icon(
+          Icons.person,
+          size: 25,
+          color: Colors.white,
+        ),
+      );
+    }
+
+    return CircleAvatar(
+      radius: 18,
+      backgroundColor: Colors.red,
+      child: ClipOval(
+        child: Image.asset(
+          profileImage!,
+          width: 36,
+          height: 36,
+          fit: BoxFit.cover,
+          errorBuilder: (context, error, stackTrace) {
+            return const Icon(
+              Icons.person,
+              size: 25,
+              color: Colors.white,
+            );
+          },
+        ),
+      ),
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -36,14 +72,8 @@ class CustomInfo extends StatelessWidget {
         child: Row(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const Icon(
-              Icons.person,
-              size: 25,
-              color: Colors.black,
-            ),
-
+            _buildProfileImage(),
             const SizedBox(width: 10),
-
             Expanded(
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
@@ -55,7 +85,6 @@ class CustomInfo extends StatelessWidget {
                       fontSize: 13,
                     ),
                   ),
-
                   Text(
                     '$action $postContent',
                     style: const TextStyle(
@@ -63,9 +92,7 @@ class CustomInfo extends StatelessWidget {
                       color: Colors.black87,
                     ),
                   ),
-
                   const SizedBox(height: 3),
-
                   Text(
                     date,
                     style: const TextStyle(
@@ -78,11 +105,6 @@ class CustomInfo extends StatelessWidget {
               ),
             ),
 
-            const Icon(
-              Icons.more_horiz,
-              size: 20,
-              color: Colors.black,
-            ),
           ],
         ),
       ),
